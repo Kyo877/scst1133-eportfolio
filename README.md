@@ -1,85 +1,114 @@
 <div align="center">
-
-<img src="./readme-assets/odyssey-cover.png" width="100%" alt="The Data Odyssey — From Curiosity to Data-Driven Solutions. SCST1133 academic portfolio by Wong Yan Kang, Universiti Teknologi Malaysia." />
-
-<br />
-
-**A living portfolio of curiosity, craft and critical thinking.**
-
-[Explore the field guide](#the-field-guide) · [Learning outcomes](#what-i-am-working-towards) · [Course materials](https://drshahizan.github.io/scst1133/) · [Assessment brief](https://drshahizan.github.io/scst1133/assessments/eportfolio.html)
-
-<sub>FACULTY OF COMPUTING &nbsp; / &nbsp; UNIVERSITI TEKNOLOGI MALAYSIA &nbsp; / &nbsp; SCST1133</sub>
-
+  <a href="https://kyo877.github.io/scst1133-eportfolio/"><img src="./readme-assets/odyssey-live.gif" alt="The Data Odyssey — an animated field journal for SCST1133 Data Engineering, by Wong Yan Kang" width="100%"></a>
+  <br>
+  <a href="https://kyo877.github.io/scst1133-eportfolio/"><img src="./readme-assets/nav-live.png" alt="01 — Live website" width="24%"></a>
+  <a href="#the-explorer"><img src="./readme-assets/nav-profile.png" alt="02 — The explorer" width="24%"></a>
+  <a href="#field-guide"><img src="./readme-assets/nav-guide.png" alt="03 — Field guide" width="24%"></a>
+  <a href="#learning-map"><img src="./readme-assets/nav-map.png" alt="04 — Learning map" width="24%"></a>
+  <br><br>
+  <b>FIELD JOURNAL &nbsp; / &nbsp; SCST1133 &nbsp; / &nbsp; UNIVERSITI TEKNOLOGI MALAYSIA</b>
+  <br>
+  <sub>Learn with curiosity. Build with purpose. Reflect with intention.</sub>
 </div>
 
----
+<br>
 
-## The expedition
+## The explorer
 
-> **Data is more than information. It is a way to understand problems, make decisions and build better solutions.**
+<table>
+<tr>
+<td width="42%" valign="middle"><a href="https://kyo877.github.io/scst1133-eportfolio/#section-a"><img src="./readme-assets/chapter-profile.png" alt="Chapter A: Professional profile" width="100%"></a></td>
+<td width="58%" valign="middle">
+<h3>Wong Yan Kang</h3>
+<b>Data Engineering student · Faculty of Computing · UTM</b>
+<p>This portfolio is a living field journal of my academic learning, industry experiences, technical projects and reflections. My goal is to connect what I learn in the classroom with meaningful data-driven solutions.</p>
+<code>LEARN</code> &nbsp; <code>BUILD</code> &nbsp; <code>REFLECT</code> &nbsp; <code>GROW</code>
+<p><a href="https://kyo877.github.io/scst1133-eportfolio/#section-a"><b>Explore my professional profile →</b></a></p>
+</td>
+</tr>
+</table>
 
-Welcome to my Data Engineering e-portfolio. This repository brings together academic learning, industry experiences, technical projects, supporting evidence and reflective practice. The illustrated website is designed as a growing field journal rather than a static résumé.
+<p align="center"><img src="./readme-assets/trail-divider.png" alt="" width="100%"></p>
 
-**Visit the live portfolio:** use the GitHub Pages website link in the repository’s **About** section once published. The live site is the primary record of my work and reflections.
+## Field guide
 
-## The field guide
+The live website brings together the six parts of the SCST1133 e-portfolio. Select any chapter below to explore its evidence, context or reflections.
 
-<img src="./readme-assets/field-guide.png" width="100%" alt="Six portfolio chapters: A Profile, B Journey, C Evidence, D Reflection, E Growth and F Sources." />
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://kyo877.github.io/scst1133-eportfolio/#section-a"><img src="./readme-assets/chapter-profile.png" alt="A — Professional profile" width="100%"></a><p>Academic background, interests, skills and professional development.</p></td>
+<td width="50%" valign="top"><a href="https://kyo877.github.io/scst1133-eportfolio/#section-b"><img src="./readme-assets/chapter-journey.png" alt="B — Learning journey" width="100%"></a><p>Core concepts, course topics and connections to learning outcomes.</p></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://kyo877.github.io/scst1133-eportfolio/#section-c-d"><img src="./readme-assets/chapter-work.png" alt="C — Selected work and evidence" width="100%"></a><p>Industry talks, projects, prototypes, reports and supporting media.</p></td>
+<td valign="top"><a href="https://kyo877.github.io/scst1133-eportfolio/#section-c-d"><img src="./readme-assets/chapter-reflection.png" alt="D — Reflection" width="100%"></a><p>Contribution, application, challenges, CLO evidence and next steps.</p></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://kyo877.github.io/scst1133-eportfolio/#section-e"><img src="./readme-assets/chapter-growth.png" alt="E — Course learning summary" width="100%"></a><p>Learning progress, changing perspectives and future goals.</p></td>
+<td valign="top"><a href="https://kyo877.github.io/scst1133-eportfolio/#section-f"><img src="./readme-assets/chapter-sources.png" alt="F — Sources and acknowledgements" width="100%"></a><p>References, evidence credits and academic integrity declarations.</p></td>
+</tr>
+</table>
 
-| Chapter | What to discover |
-| :--- | :--- |
-| **A · Professional Profile** | Academic background, skills and interests. |
-| **B · Learning Journey** | Foundations, data landscape, ecosystem, lifecycle, responsibility and innovation. |
-| **C · Selected Work** | Coursework, industry experiences, projects and supporting evidence. |
-| **D · Reflection** | Contributions, lessons, decisions, CLO evidence and improvements. |
-| **E · Learning Summary** | Developing understanding and future goals. |
-| **F · Sources & Acknowledgements** | References, credits and responsible use of digital tools. |
+<p align="center"><img src="./readme-assets/trail-divider.png" alt="" width="100%"></p>
 
-## What I am working towards
+## Learning map
 
-**01 / EXPLAIN** — Understand computing components and their relationships in data-driven systems (CLO1).
+<p align="center"><img src="./readme-assets/data-route.gif" alt="Animated data engineering lifecycle: generate, ingest, store, transform and serve" width="100%"></p>
 
-**02 / CONSTRUCT** — Connect suitable technologies and practices to a basic data engineering lifecycle (CLO2).
-
-**03 / DEVELOP** — Develop solutions and prototypes with ethical and professional considerations (CLO3).
-
-The individual artifacts in the portfolio document the evidence and limitations of my progress towards these outcomes.
-
-## Built to keep growing
-
-The experience combines an illustrated interface, responsive navigation, interactive learning maps, expandable evidence galleries and reflective case studies. It is built with **HTML, CSS and JavaScript** and published through **GitHub Pages**.
+<table>
+<tr><th>Trail</th><th>Focus</th><th>Learning outcomes</th></tr>
+<tr><td><b>01 / Foundations</b></td><td>Computing concepts and digital tools</td><td><code>CLO1</code></td></tr>
+<tr><td><b>02 / Landscape</b></td><td>Data engineering and the data landscape</td><td><code>CLO1</code> <code>CLO2</code></td></tr>
+<tr><td><b>03 / Ecosystem</b></td><td>Industry roles, components and collaboration</td><td><code>CLO1</code> <code>CLO2</code></td></tr>
+<tr><td><b>04 / Lifecycle</b></td><td>Data acquisition and engineering workflow</td><td><code>CLO2</code></td></tr>
+<tr><td><b>05 / Responsibility</b></td><td>Management, governance and ethics</td><td><code>CLO2</code> <code>CLO3</code></td></tr>
+<tr><td><b>06 / Innovation</b></td><td>Emerging areas and design thinking</td><td><code>CLO1</code> <code>CLO3</code></td></tr>
+</table>
 
 <details>
-<summary><b>Repository structure &amp; publishing notes</b></summary>
+<summary><b>Unfold the course learning outcomes (CLOs)</b></summary>
+<br>
+
+| Outcome | Focus |
+| --- | --- |
+| **CLO1 · Explain** | Explain how IT components interact in data-driven systems through systems thinking. |
+| **CLO2 · Construct** | Construct a basic data engineering lifecycle using suitable technologies, practices and standards. |
+| **CLO3 · Develop** | Develop a prototype addressing the data ecosystem and lifecycle with ethical and professional considerations. |
+
+</details>
+
+<details>
+<summary><b>Unfold the repository structure</b></summary>
 
 ```text
 scst1133-eportfolio/
-├── index.html        # Public website
-├── README.md         # Project introduction
-├── readme-assets/    # README artwork
-└── assets/           # Supporting media and documents when required
+├── index.html          # Public interactive website
+├── README.md           # This field guide
+├── readme-assets/      # README illustrations and animations
+└── assets/            # Public course evidence and supporting files
 ```
 
-Styles, scripts and embedded media are contained in the public HTML. Larger resources may be stored separately in the assets folder. Keep all required public assets alongside the exported index.html. The private editor and private original materials are not intended for this repository.
+The interactive website is maintained separately from this README. The published portfolio is the primary record of current work and reflections.
 
 </details>
 
 <details>
-<summary><b>Academic integrity &amp; acknowledgements</b></summary>
+<summary><b>Course references and academic integrity</b></summary>
 
-This portfolio is intended to document authentic learning and distinguishes individual and group contributions. References, external resources and any digital or AI assistance are acknowledged in the relevant entries and in the website’s Sources &amp; Acknowledgements chapter. Public materials should be shared with appropriate permission.
+- [SCST1133 course materials](https://drshahizan.github.io/scst1133/)
+- [E-portfolio assessment brief](https://drshahizan.github.io/scst1133/assessments/eportfolio.html)
+- [UTM Faculty of Computing](https://comp.utm.my/)
+
+Evidence credits and AI-use declarations are provided in the live portfolio. Illustrations in this README are adapted from the portfolio's decorative artwork; they are not photographs of course activities.
 
 </details>
 
----
+<p align="center"><img src="./readme-assets/trail-divider.png" alt="" width="100%"></p>
 
 <div align="center">
-
-### Small steps today, big dreams tomorrow.
-
-**FROM LEARNING TO LEADING**
-
-<sub>LEARN &nbsp; / &nbsp; BUILD &nbsp; / &nbsp; REFLECT &nbsp; / &nbsp; GROW</sub>
-
+  <h2>The journey continues.</h2>
+  <p><i>Small steps today, big dreams tomorrow.</i></p>
+  <a href="https://kyo877.github.io/scst1133-eportfolio/"><img src="./readme-assets/nav-live.png" alt="Visit the live portfolio" width="32%"></a>
+  <br><br>
+  <sub>SCST1133 · FIELD JOURNAL · FROM LEARNING TO LEADING</sub>
 </div>
-
